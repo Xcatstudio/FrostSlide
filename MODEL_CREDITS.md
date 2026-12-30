@@ -1,0 +1,50 @@
+# BMW M3 E36
+
+**1993 BMW M3 Coupe (E36)** by **Ddiaz Design**.
+
+Metadata supplied inside the user's original GLB:
+
+- Author: https://sketchfab.com/ddiaz-design
+- Source: https://sketchfab.com/3d-models/1993-bmw-m3-coupe-e36-76401039fa80419ab036bea09acb898d
+- License: **CC BY-NC-SA 4.0**, http://creativecommons.org/licenses/by-nc-sa/4.0/
+
+`assets/bmw-e36.glb` is an unchanged local copy of the GLB provided by the user.
+It is embedded in `FADE.exe`; no remote models, textures or recordings are fetched.
+At runtime the engine rescales and reorients the model, separates the existing wheel
+and steering geometry into animation groups, and approximates its glTF materials
+with the prototype's OpenGL renderer. The original mesh, interior and textures are retained.
+The baked instrument face is replaced at runtime by a procedurally drawn face
+with an animated speed needle and a trip odometer; the source GLB is unchanged.
+
+The model's license includes noncommercial and share-alike terms; keep this credit
+and the model's license information with any distribution of this prototype.
+
+# Driver hands
+
+**Human Left hand 3d model free** by **iGauravRajput**.
+
+Metadata supplied inside the user's hand GLB:
+
+- Author: https://sketchfab.com/iGauravRajput
+- Source: https://sketchfab.com/3d-models/human-left-hand-3d-model-free-429c60007456450c82df9b3481a79b93
+- License: **CC BY 4.0**, http://creativecommons.org/licenses/by/4.0/
+
+`assets/human-left-hand.glb` is an unchanged local copy of the user's file and is
+embedded in `FADE.exe`. The engine assigns a procedural finger rig, bends the fingers
+for the steering pose, and mirrors the left hand to make a right hand. The original
+mesh and texture are retained. Keep this author credit with distributed builds.
+
+## −34° Endless Rally / Северный лес
+Copyright © 2026 imperatoranton. Салон, текстуры приборов, адаптация снегопада и брызг из предоставленного minus-34.html.
+https://github.com/imperatoranton/severny-les
+Условия автора в assets/source/NORTHERN-LICENSE.txt, сведения о сторонних материалах в assets/source/NORTHERN-THIRD-PARTY.md.
+Для переноса охраняемых материалов в другой проект и распространения необходимо предварительное письменное разрешение правообладателей.
+Перчатки, рукава и позы перехвата руля также взяты из −34° Endless Rally / Северный лес, автор imperatoranton.
+
+## 2009 BMW M5 E60
+
+[2009 BMW M5 E60](https://sketchfab.com/3d-models/2009-bmw-m5-e60-cf06f6e9cdd74b1687e313c12ef8b529) by [OUTPISTON](https://sketchfab.com/outpiston).
+The supplied GLB identifies the license as [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The adapted model in assets/m5.gz uses the same license. Changes include mesh simplification, coordinate conversion, material adjustments and grouping for steering, lights and damage.
+Rebuild with node tools/m5.mjs "path/to/2009_bmw_m5_e60.glb".
+Snow Trees Pack LOWPOLY by EFX (https://sketchfab.com/3d-models/snow-trees-pack-lowpoly-8927ca8abbfc4871a029323480d1ad05), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Individual trees and shrubs rescaled and converted for FADE.
