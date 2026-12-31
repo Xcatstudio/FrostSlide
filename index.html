@@ -1,1 +1,63 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FrostSlide Launcher</title><style>body{margin:0;background:#08111c;color:#eef8ff;font:16px Segoe UI,Arial;display:grid;place-items:center;min-height:100vh}main{max-width:760px;padding:48px}h1{font-size:54px;margin:0 0 8px}p{color:#a9c5d5;font-size:20px}.btn{display:inline-block;background:#73e5fa;color:#08111c;padding:16px 26px;border-radius:4px;text-decoration:none;font-weight:700;margin:18px 12px 18px 0}.secondary{color:#73e5fa;text-decoration:none}small{color:#7590a0}</style></head><body><main><small>FADE ENGINE / WINTER DRIVE</small><h1>FrostSlide</h1><p>FrostSlide 1.23 · BMW M3, M5 E60, M5 F90 и Nissan 350Z.</p><a class="btn" href="https://github.com/Xcatstudio/FrostSlide/releases/latest/download/FrostSlideLauncher.exe">Скачать лаунчер</a><a class="secondary" href="https://github.com/Xcatstudio/FrostSlide/releases">Все релизы →</a><p><small>Лаунчер сам попросит выбрать папку установки и будет получать обновления.</small></p></main></body></html>
+﻿<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FrostSlide — зимние заезды для Windows</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090f16;color:#f4f8ff;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+a,button{color:inherit;text-decoration:none}button{background:none;border:0;padding:0;cursor:pointer;font:inherit}
+.wrap{width:min(88%,1240px);margin:auto}header{background:linear-gradient(0deg,#090f16,transparent 23%),linear-gradient(90deg,#030b15ef,transparent 78%),url(winter.jpg) center 65%/cover}
+nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:22px}
+nav{height:84px;border-bottom:1px solid #ffffff30;font-size:15px;font-weight:600}
+.brand{font:bold italic 21px Arial;letter-spacing:-1px;margin-right:auto}
+.brand:before{content:"";display:inline-block;width:25px;height:16px;background:repeating-linear-gradient(90deg,#92efff 0 6px,transparent 6px 9px);transform:skew(-27deg);margin-right:10px}
+nav a:hover,footer a:hover{color:#92efff}.hero{padding:clamp(90px,13vh,175px) 0 125px}
+small{font:700 12px monospace;letter-spacing:2px;color:#95ebff;text-transform:uppercase}
+h1{font:italic 1000 clamp(56px,10vw,148px)/1 Arial;letter-spacing:-.08em;margin:19px 0 24px -.03em}
+p{font-size:clamp(17px,1.5vw,21px);color:#c6d6e5;max-width:445px;margin:0 0 32px}
+.cta{display:inline-flex;align-items:center;gap:30px;background:#a0efff;color:#051525;border-radius:12px;padding:15px 25px;font-weight:700;transition:.25s}
+.cta:hover{background:white;transform:translateY(-3px)}.cta span{font-size:22px}
+.hint{font-size:14px;color:#b1bfce;margin-top:15px}
+h2{font-size:clamp(30px,4vw,48px);letter-spacing:-.045em;margin:6px 0 24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 16px}
+.grid button{position:relative;overflow:hidden;border-radius:14px;text-align:left;background:#121d29}
+img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .45s}
+.grid button:hover img{transform:scale(1.05)}.grid span{display:flex;justify-content:space-between;padding:15px 18px;font-weight:600}
+.grid span:after{content:"↗";color:#92efff}
+footer{margin-top:60px!important;border-top:1px solid #ffffff21;padding:32px 0;color:#aabed2;font-size:14px}
+dialog{background:#0e1925;color:white;width:min(94vw,130vh);padding:0;border:0;border-radius:16px}
+dialog::backdrop{background:#010609ed}dialog .row{padding:12px 20px}dialog button{font-size:23px;min-width:34px}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}nav a:nth-child(2){display:none}header{background-position:66% center}.hero{padding:60px 0 210px}nav{height:68px}.grid span{font-size:14px;padding:12px}footer{flex-wrap:wrap}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.hero{padding-bottom:185px}header{background:linear-gradient(#07101bea 14%,#07101b99 53%,transparent 80%,#090f16),url(winter.jpg) 76% bottom/auto 74% no-repeat}h1{font-size:17vw}nav{font-size:13px}}
+</style></head>
+<body><header><div class="wrap">
+<nav><a class="brand" href="#">FrostSlide</a><a href="#shots">Скриншоты</a><a href="https://github.com/Xcatstudio/FrostSlide/releases">Что нового ↗</a></nav>
+<div class="hero"><small>Windows x64 &nbsp; / &nbsp; Версия 1.23.1</small>
+<h1>FrostSlide</h1>
+<p>Выбирай одну из четырёх машин и выходи в занос на заснеженной трассе под северным сиянием.</p>
+<a class="cta" href="https://github.com/Xcatstudio/FrostSlide/releases/latest/download/FrostSlideLauncher.exe">Скачать лаунчер <span>↓</span></a>
+<div class="hint">Запусти лаунчер и нажми «Установить».</div></div></div></header>
+<main id="shots" class="wrap"><small>Галерея / 06</small><h2>Кадры из игры</h2>
+<div class="grid"></div></main>
+<footer class="wrap"><b>FrostSlide · FADE ENGINE</b><a href="https://github.com/Xcatstudio/FrostSlide">Проект на GitHub ↗</a></footer>
+<dialog aria-label="Просмотр скриншотов"><img alt=""><div class="row"><button aria-label="Назад">←</button><span></span><button aria-label="Вперёд">→</button><button aria-label="Закрыть">×</button></div></dialog>
+<script>
+const shots=[['snow-slide','Занос на снегу'],['350z-front1','Nissan 350Z'],['winter-sky','Северное сияние'],['m5-front','BMW M5 E60'],['cockpit-f90','За рулём M5 F90'],['f90-rear','BMW M5 F90']];
+const modal=document.querySelector('dialog'),[prev,next,closeBtn]=modal.querySelectorAll('button');
+let current=0;
+function show(i){
+ current=(i+shots.length)%shots.length;
+ const [src,title]=shots[current],img=modal.querySelector('img');
+ img.src=src+'.jpg';img.alt=title;
+ modal.querySelector('span').textContent=(current+1)+' / 6 · '+title;
+ if(!modal.open)modal.showModal();
+}
+shots.forEach(([src,title],i)=>{
+ const btn=document.createElement('button');
+ btn.innerHTML='<img loading="lazy" src="'+src+'.jpg" alt=""><span>'+title+'</span>';
+ btn.onclick=()=>show(i);document.querySelector('.grid').append(btn);
+});
+prev.onclick=()=>show(current-1);next.onclick=()=>show(current+1);closeBtn.onclick=()=>modal.close();
+modal.onkeydown=e=>{if(e.key==='ArrowRight')next.click();if(e.key==='ArrowLeft')prev.click()};
+modal.onclick=e=>{if(e.target===modal)modal.close()};
+</script></body></html>
+
