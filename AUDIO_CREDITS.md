@@ -28,3 +28,6 @@ The F90 uses a generated Sound exhaust effect (assets/source/music-12s-2dcc80141
 
 ## Nissan 350Z
 Generated Sound exhaust effect (assets/source/music-6s-3c55cadcd464.wav) processed with tools/350z-audio.mjs and mixed with procedural six-cylinder firing, intake and overrun. Simulated audio.
+
+## Nissan Skyline GT-R R33 LM
+Two original AudioGen effects provide the steady straight-six idle and loaded engine layers. The WAV and matching .dat sources are in assets/source (music-6s-b8cc31c6d6a6 and music-6s-a02347783f3a). Run node tools/skyline-audio.mjs to prepare the loops. Turbo whistle, boost and overrun are procedural. The result is a fictional simulation, not a manufacturer recording.
