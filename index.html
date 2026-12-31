@@ -31,24 +31,24 @@ dialog::backdrop{background:#010609ed}dialog .row{padding:12px 20px}dialog butto
 </style></head>
 <body><header><div class="wrap">
 <nav><a class="brand" href="#">FrostSlide</a><a href="#shots">Скриншоты</a><a href="https://github.com/Xcatstudio/FrostSlide/releases">Что нового ↗</a></nav>
-<div class="hero"><small>Windows x64 &nbsp; / &nbsp; Версия 1.24</small>
+<div class="hero"><small>Windows x64 &nbsp; / &nbsp; Версия 1.25</small>
 <h1>FrostSlide</h1>
-<p>Выбирай одну из четырёх машин и выходи в занос на заснеженной трассе под северным сиянием.</p>
+<p>Выбирай одну из пяти машин и выходи в занос на заснеженной трассе под северным сиянием.</p>
 <a class="cta" href="https://github.com/Xcatstudio/FrostSlide/releases/latest/download/FrostSlideLauncher.exe">Скачать лаунчер <span>↓</span></a>
 <div class="hint">Запусти лаунчер и нажми «Установить».</div></div></div></header>
-<main id="shots" class="wrap"><small>Галерея / 06</small><h2>Кадры из игры</h2>
+<main id="shots" class="wrap"><small>Галерея / 08</small><h2>Кадры из игры</h2>
 <div class="grid"></div></main>
 <footer class="wrap"><b>FrostSlide · FADE ENGINE</b><a href="https://github.com/Xcatstudio/FrostSlide">Проект на GitHub ↗</a></footer>
 <dialog aria-label="Просмотр скриншотов"><img alt=""><div class="row"><button aria-label="Назад">←</button><span></span><button aria-label="Вперёд">→</button><button aria-label="Закрыть">×</button></div></dialog>
 <script>
-const shots=[['snow-slide','Занос на снегу'],['350z-front1','Nissan 350Z'],['winter-sky','Северное сияние'],['m5-front','BMW M5 E60'],['cockpit-f90','За рулём M5 F90'],['f90-rear','BMW M5 F90']];
+const shots=[['r33-front','Nissan Skyline GT-R R33 LM'],['cockpit-r33','За рулём Skyline'],['snow-slide','Занос на снегу'],['350z-front1','Nissan 350Z'],['winter-sky','Северное сияние'],['m5-front','BMW M5 E60'],['cockpit-f90','За рулём M5 F90'],['f90-rear','BMW M5 F90']];
 const modal=document.querySelector('dialog'),[prev,next,closeBtn]=modal.querySelectorAll('button');
 let current=0;
 function show(i){
  current=(i+shots.length)%shots.length;
  const [src,title]=shots[current],img=modal.querySelector('img');
  img.src=src+'.jpg';img.alt=title;
- modal.querySelector('span').textContent=(current+1)+' / 6 · '+title;
+ modal.querySelector('span').textContent=(current+1)+' / '+shots.length+' · '+title;
  if(!modal.open)modal.showModal();
 }
 shots.forEach(([src,title],i)=>{
