@@ -48,3 +48,14 @@ The supplied GLB identifies the license as [CC BY-NC-SA 4.0](https://creativecom
 The adapted model in assets/m5.gz uses the same license. Changes include mesh simplification, coordinate conversion, material adjustments and grouping for steering, lights and damage.
 Rebuild with node tools/m5.mjs "path/to/2009_bmw_m5_e60.glb".
 Snow Trees Pack LOWPOLY by EFX (https://sketchfab.com/3d-models/snow-trees-pack-lowpoly-8927ca8abbfc4871a029323480d1ad05), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Individual trees and shrubs rescaled and converted for FADE.
+
+## 2018 BMW M5 (F90)
+
+[OUTPISTON](https://sketchfab.com/outpiston), [original model](https://sketchfab.com/3d-models/2018-bmw-m5-f90-7e76fd2d8b6d4d29b3da2b87936f826d), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The original user-supplied GLB is in assets/source. The Blender and FrostSlide adaptations retain its interior and textures, add blue paint, movable steering and wheel groups, and integrate lighting and instruments. The adapted model is distributed under the same CC BY-NC-SA 4.0 license.
+Rebuild with Blender in background factory mode using tools/import_f90.py from the project root.
+
+## Nissan 350z
+
+[David_Holiday](https://sketchfab.com/David_Holiday), [original model](https://sketchfab.com/3d-models/nissan-350z-18c081f765854d249bb8dc580a1e9f7c), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The user-supplied GLB is preserved in assets/source. Blender conversion via tools/nissan.py adjusts glazing, paint, scale, lighting groups, wheels and steering for FrostSlide.

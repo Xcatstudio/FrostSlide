@@ -22,3 +22,9 @@ AudioGen создал звуки мотора в стиле BMW M3 E36, шин �
 
 ## BMW M5 E60
 Three original AudioGen V10 effects for idle, medium load and high revs. Run node tools/m5-audio.mjs to prepare the loops from assets/source. M5Sound adds RPM-dependent firing pulses, intake, shift and overrun, tyres, wind, indicator relay and twin-tone horn. The radio and other traffic are shared.
+
+## BMW M5 F90
+The F90 uses a generated Sound exhaust effect (assets/source/music-12s-2dcc80141e30.wav, processed by tools/f90-audio.mjs) and synthesized V8 firing, boost and lift-off layers. This is a simulation, not an original manufacturer recording.
+
+## Nissan 350Z
+Generated Sound exhaust effect (assets/source/music-6s-3c55cadcd464.wav) processed with tools/350z-audio.mjs and mixed with procedural six-cylinder firing, intake and overrun. Simulated audio.
