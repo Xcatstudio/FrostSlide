@@ -31,3 +31,11 @@ Generated Sound exhaust effect (assets/source/music-6s-3c55cadcd464.wav) process
 
 ## Nissan Skyline GT-R R33 LM
 Two original AudioGen effects provide the steady straight-six idle and loaded engine layers. The WAV and matching .dat sources are in assets/source (music-6s-b8cc31c6d6a6 and music-6s-a02347783f3a). Run node tools/skyline-audio.mjs to prepare the loops. Turbo whistle, boost and overrun are procedural. The result is a fictional simulation, not a manufacturer recording.
+
+## Toyota Supra MK4
+
+Три стилизованных слоя рядного шестицилиндрового двигателя для холостого хода, средней и высокой нагрузки подготовлены для этой версии с помощью AudioGen и обработки в игровой аудиосистеме. Файлы `assets/supra-idle.wav`, `assets/supra-mid.wav` и `assets/supra-high.wav` являются игровыми звуковыми эффектами, а не записью автомобиля Toyota.
+
+## Бернаут
+
+Звук пробуксовки шин на снегу и асфальте сгенерирован через OpenAI AudioGen. Для игрового микшера подготовлен зацикленный монофайл PCM 22,05 кГц.

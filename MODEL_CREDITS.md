@@ -59,3 +59,11 @@ Rebuild with Blender in background factory mode using tools/import_f90.py from t
 
 [David_Holiday](https://sketchfab.com/David_Holiday), [original model](https://sketchfab.com/3d-models/nissan-350z-18c081f765854d249bb8dc580a1e9f7c), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 The user-supplied GLB is preserved in assets/source. Blender conversion via tools/nissan.py adjusts glazing, paint, scale, lighting groups, wheels and steering for FrostSlide.
+
+## Nissan Skyline GT-R R33 LM
+
+[Ddiaz Design](https://sketchfab.com/ddiaz-design), [original model](https://sketchfab.com/3d-models/1995-nissan-skyline-gt-r-skyline-r33-lm-4d048ecf5ceb4ba29d3a05a77505ee52), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The original user-supplied GLB is preserved in `assets/source/skyline-r33.glb`. FrostSlide adapts it for the garage, interior camera, lights, steering and animated wheels.
+
+## Toyota Supra MK4 (1997)
+
+[Pooya_dh](https://sketchfab.com/Pooya_dh), [original model](https://sketchfab.com/3d-models/toyota-supra-mk4-supra-1997-free-download-18e530a1f4e04b4bbc5f51a09e2f95e2), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The original user-supplied GLB is preserved in `assets/source/supra-mk4.glb`. FrostSlide adapts its interior, lights, steering and wheels for driving.
