@@ -67,3 +67,12 @@ The user-supplied GLB is preserved in assets/source. Blender conversion via tool
 ## Toyota Supra MK4 (1997)
 
 [Pooya_dh](https://sketchfab.com/Pooya_dh), [original model](https://sketchfab.com/3d-models/toyota-supra-mk4-supra-1997-free-download-18e530a1f4e04b4bbc5f51a09e2f95e2), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The original user-supplied GLB is preserved in `assets/source/supra-mk4.glb`. FrostSlide adapts its interior, lights, steering and wheels for driving.
+
+
+## Toyota Mark II JZX90
+
+Модель и текстуры из предоставленного архива MadZ Toyota Mark 2. В метаданных модификации указаны MadZ и различные авторы. Геометрия и материалы адаптированы для FrostSlide.
+
+## Текстуры зимней дороги
+
+2K текстура снега [Snow 02](https://polyhaven.com/a/snow_02) создана Rob Tuytel. 2K текстура заснеженного асфальта [Asphalt Snow](https://polyhaven.com/a/asphalt_snow) создана eye-candy.xyz. Обе распространяются на условиях [CC0](https://polyhaven.com/license). Игровой шейдер использует их цветовые карты вместе с колеёй, мокрыми пятнами и освещением.
